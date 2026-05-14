@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>VIBRAZ — by Baquez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Bebas+Neue&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+<link rel="stylesheet" href="style.css"/>
+
+
+</head>
+
+<body>
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMobileMenu()">✕</button>
+  <a href="#hero" onclick="closeMobileMenu()">Inicio</a>
+  <a href="#video-section" onclick="closeMobileMenu()">Video</a>
+  <a href="#about" onclick="closeMobileMenu()">Nosotros</a>
+  <a href="#gallery" onclick="closeMobileMenu()">Galería</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contacto</a>
+</div>
+
+<!-- Nav -->
+<nav id="navbar">
+  <span class="nav-brand">VIBRAZ</span>
+  <ul class="nav-links">
+    <li><a href="#hero">Inicio</a></li>
+    <li><a href="#video-section">Video</a></li>
+    <li><a href="#about">Nosotros</a></li>
+    <li><a href="#gallery">Galería</a></li>
+    <li><a href="#contact" class="nav-cta">Contacto</a></li>
+  </ul>
+  <button class="hamburger" onclick="openMobileMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-bg-img"></div>
+  <div class="sparks" id="sparks"></div>
+  <div class="hero-noise"></div>
+  <div class="hero-line"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge" id="heroBadge">
+      <span class="hero-badge-dot"></span>
+      Música en vivo · DJ Set · Electrónica
+    </div>
+
+    <div class="hero-logo-wrap">
+      <!-- REEMPLAZA esta línea con la ruta a tu logo real -->
+      <img class="hero-logo-img" src="img/Logo_Vibraz_1-remove 2.png" alt="Logo VIBRAZ" />
+    </div>
+
+    <p class="hero-tagline" id="heroTagline">Hermanos · Ritmo · Fuego</p>
+  </div>
+
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+<!-- ══ VIDEO ══ -->
+<section id="video-section">
+  <div class="video-inner">
+    <div class="video-text reveal-left">
+      <div class="section-label">En acción</div>
+      <h2 class="section-title">SIENTE<br><span class="fire-text">LA VIBRA</span></h2>
+      <p>Los hermanos Baquez transforman cada presentación en una experiencia única. Su energía, su conexión y su dominio del ritmo lo dicen todo — sin palabras.</p>
+    </div>
+
+    <div class="video-wrap reveal-right">
+      <!-- REEMPLAZA el src con tu video de YouTube: https://www.youtube.com/embed/TU_VIDEO_ID -->
+      <div class="video-placeholder" id="videoPlaceholder" onclick="loadVideo()">
+        <div class="video-play-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="white">
+            <polygon points="5,3 19,12 5,21"/>
+          </svg>
+        </div>
+        <span>Ver presentación</span>
+      </div>
+      <iframe id="videoFrame" style="display:none"
+        src="https://www.youtube.com/embed/ZsdmmA3Li6A?autoplay=1"
+        allow="autoplay; encrypted-media"
+        allowfullscreen>
+      </iframe>
+      <div class="video-deco"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-header reveal">
+      <div class="section-label">Historia</div>
+      <h2 class="section-title">LOS HERMANOS<br><span class="fire-text">BAQUEZ</span></h2>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card">
+        <div class="about-card-bg">
+          <!-- Imagen artista 1: coloca background-image: url('foto1.jpg') -->
+          <span class="g-icon">DJ</span>
+        </div>
+        <span class="about-card-num">01</span>
+        <div class="about-card-info">
+          <div class="about-card-name">NOMBRE BAQUEZ</div>
+          <div class="about-card-role">DJ · Productor</div>
+          <div class="about-card-bio">Arquitecto del sonido. Con más de X años en las tornamesas, su flow es inconfundible.</div>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="about-card-bg">
+          <span class="g-icon">MC</span>
+        </div>
+        <span class="about-card-num">02</span>
+        <div class="about-card-info">
+          <div class="about-card-name">NOMBRE BAQUEZ</div>
+          <div class="about-card-role">MC · Productor</div>
+          <div class="about-card-bio">La voz del fuego. Su energía en el micrófono prende cada evento como ninguno.</div>
+        </div>
+      </div>
+
+      <div class="about-card">
+        <div class="about-card-bg">
+          <span class="g-icon">VJ</span>
+        </div>
+        <span class="about-card-num">03</span>
+        <div class="about-card-info">
+          <div class="about-card-name">NOMBRE BAQUEZ</div>
+          <div class="about-card-role">VJ · Dirección artística</div>
+          <div class="about-card-bio">Los visuales que complementan el universo VIBRAZ en cada show en vivo.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-text-block">
+      <div class="about-stat-col reveal-left">
+        <div class="about-stat">
+          <span class="about-stat-num" data-target="200">0</span>
+          <span class="about-stat-label">Shows realizados</span>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat-num" data-target="15">0</span>
+          <span class="about-stat-label">Ciudades</span>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat-num" data-target="8">0</span>
+          <span class="about-stat-label">Años juntos</span>
+        </div>
+      </div>
+
+      <div class="about-desc reveal-right">
+        <strong>VIBRAZ by Baquez</strong> nació de la pasión compartida de tres hermanos por la música electrónica, el hip-hop y los ritmos que mueven a las multitudes. Desde sus primeras sesiones en el barrio hasta los escenarios más grandes del país, su propuesta es simple: <strong>si no lo sientes, no es suficiente.</strong>
+        <br><br>
+        Su sonido mezcla lo urbano con lo electrónico, creando atmósferas intensas y momentos que el público no olvida. Cada set es una historia, cada show es una experiencia.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALERÍA ══ -->
+<section id="gallery">
+  <div class="gallery-inner">
+    <div class="gallery-header">
+      <div>
+        <div class="section-label">Donde hemos estado</div>
+        <h2 class="section-title reveal">GALERÍA<br><span class="fire-text">DE SHOWS</span></h2>
+      </div>
+      <p style="color:rgba(255,255,255,0.35); font-size:0.9rem; max-width:300px; line-height:1.6; font-weight:300;" class="reveal">
+        Cada ciudad, una historia. Cada noche, un incendio.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="g-bg"><span class="g-icon">FOTO 1</span></div>
+        <div class="g-overlay">
+          <div>
+            <span class="g-loc">Bogotá · 2024</span>
+            <div class="g-label">FESTIVAL ELECTRONICA</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="g-bg"><span class="g-icon">FOTO 2</span></div>
+        <div class="g-overlay">
+          <div>
+            <span class="g-loc">Medellín · 2024</span>
+            <div class="g-label">CLUB NIGHT</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="g-bg"><span class="g-icon">FOTO 3</span></div>
+        <div class="g-overlay">
+          <div>
+            <span class="g-loc">Cali · 2023</span>
+            <div class="g-label">OPEN AIR</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="g-bg"><span class="g-icon">FOTO 4</span></div>
+        <div class="g-overlay">
+          <div>
+            <span class="g-loc">Barranquilla · 2023</span>
+            <div class="g-label">CARNAVAL</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="g-bg"><span class="g-icon">FOTO 5</span></div>
+        <div class="g-overlay">
+          <div>
+            <span class="g-loc">Bogotá · 2025</span>
+            <div class="g-label">VIBRAZ TOUR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ticker -->
+    <div class="gallery-ticker">
+      <div class="ticker-track">
+        <div class="ticker-item">Bogotá <span class="sep">✦</span> Medellín <span class="sep">✦</span> Cali <span class="sep">✦</span> Barranquilla <span class="sep">✦</span> Cartagena <span class="sep">✦</span> Pereira <span class="sep">✦</span> Bucaramanga <span class="sep">✦</span> Manizales <span class="sep">✦</span></div>
+        <div class="ticker-item">Bogotá <span class="sep">✦</span> Medellín <span class="sep">✦</span> Cali <span class="sep">✦</span> Barranquilla <span class="sep">✦</span> Cartagena <span class="sep">✦</span> Pereira <span class="sep">✦</span> Bucaramanga <span class="sep">✦</span> Manizales <span class="sep">✦</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACTO ══ -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label" style="justify-content:center; margin-bottom:0.75rem;">Trabaja con nosotros</div>
+    <h2 class="section-title reveal">CONTÁCTANOS</h2>
+    <p>¿Quieres a VIBRAZ en tu evento? Escríbenos y haremos que la noche sea inolvidable.</p>
+
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-field">
+          <input type="text" id="nombre" placeholder=" " required>
+          <label for="nombre">Tu nombre</label>
+        </div>
+        <div class="form-field">
+          <input type="email" id="email" placeholder=" " required>
+          <label for="email">Correo electrónico</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <input type="text" id="ciudad" placeholder=" ">
+          <label for="ciudad">Ciudad del evento</label>
+        </div>
+        <div class="form-field">
+          <input type="text" id="fecha" placeholder=" " onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+          <label for="fecha">Fecha aproximada</label>
+        </div>
+      </div>
+      <div class="form-field">
+        <textarea id="mensaje" placeholder=" " required></textarea>
+        <label for="mensaje">Cuéntanos sobre tu evento</label>
+      </div>
+      <button type="submit" class="btn-submit">
+        Enviar mensaje
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+        </svg>
+      </button>
+    </form>
+
+    <div class="contact-socials">
+      <!-- Instagram -->
+      <a href="#" class="social-btn" title="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+        </svg>
+      </a>
+      <!-- TikTok -->
+      <a href="#" class="social-btn" title="TikTok">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.79a8.18 8.18 0 004.78 1.52V6.85a4.85 4.85 0 01-1.01-.16z"/>
+        </svg>
+      </a>
+      <!-- YouTube -->
+      <a href="#" class="social-btn" title="YouTube">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/>
+          <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <!-- Spotify -->
+      <a href="#" class="social-btn" title="Spotify">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><path d="M8 13s1.5-1 4-1 5 1 5 1M7 10s2-1.5 5-1.5 6 1.5 6 1.5M9 16s1-0.5 3-0.5 4 0.5 4 0.5"/>
+        </svg>
+      </a>
+      <!-- WhatsApp -->
+      <a href="https://wa.me/57TUNUMERO" class="social-btn" title="WhatsApp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <span class="footer-brand">VIBRAZ</span>
+  <span class="footer-copy">© 2025 VIBRAZ by Baquez. Todos los derechos reservados.</span>
+</footer>
+
+<script>
+/* ══════════════════════════════════════════
+   GSAP SETUP
+══════════════════════════════════════════ */
+gsap.registerPlugin(ScrollTrigger, TextPlugin);
+
+/* ── Custom cursor ── */
+const cursor = document.getElementById('cursor');
+const ring   = document.getElementById('cursorRing');
+
+window.addEventListener('mousemove', e => {
+  gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0.1 });
+  gsap.to(ring,   { x: e.clientX, y: e.clientY, duration: 0.25 });
+});
+
+document.querySelectorAll('a, button, .gallery-item, .about-card').forEach(el => {
+  el.addEventListener('mouseenter', () => {
+    gsap.to(cursor, { width: 20, height: 20, duration: 0.2 });
+    gsap.to(ring,   { width: 56, height: 56, borderColor: 'rgba(240,34,7,0.9)', duration: 0.2 });
+  });
+  el.addEventListener('mouseleave', () => {
+    gsap.to(cursor, { width: 12, height: 12, duration: 0.2 });
+    gsap.to(ring,   { width: 36, height: 36, borderColor: 'rgba(240,34,7,0.6)', duration: 0.2 });
+  });
+});
+
+/* ── Navbar scroll ── */
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+/* ══ HERO ENTRANCE ══ */
+const heroTl = gsap.timeline({ delay: 0.2 });
+
+heroTl
+  .from('.hero-bg',    { opacity: 0, duration: 1.2, ease: 'power2.out' })
+  .from('.hero-logo-img', {
+    opacity: 0, scale: 0.7, duration: 1.1, ease: 'back.out(1.4)'
+  }, '-=0.6')
+  .to('#heroBadge', {
+    opacity: 1, y: 0, duration: 0.7, ease: 'power3.out'
+  }, '-=0.3')
+  .to('#heroTagline', {
+    opacity: 1, y: 0, duration: 0.6, ease: 'power3.out'
+  }, '-=0.3');
+
+/* ── Sparks generator ── */
+function createSparks() {
+  const container = document.getElementById('sparks');
+  for (let i = 0; i < 40; i++) {
+    const s = document.createElement('div');
+    s.className = 'spark';
+    const size = Math.random() * 4 + 1;
+    const colors = ['#f02207','#f55200','#f5a623','#ff6b00'];
+    s.style.cssText = `
+      left: ${Math.random() * 100}%;
+      bottom: ${Math.random() * 30}%;
+      width: ${size}px;
+      height: ${size}px;
+      background: ${colors[Math.floor(Math.random()*colors.length)]};
+      animation-duration: ${3 + Math.random() * 5}s;
+      animation-delay: ${Math.random() * 4}s;
+      --dx: ${(Math.random() - 0.5) * 200}px;
+    `;
+    container.appendChild(s);
+  }
+}
+createSparks();
+
+/* ══ SCROLL TRIGGERS ══ */
+
+/* Reveal genérico */
+gsap.utils.toArray('.reveal').forEach(el => {
+  gsap.to(el, {
+    opacity: 1, y: 0,
+    duration: 0.9, ease: 'power3.out',
+    scrollTrigger: { trigger: el, start: 'top 85%' }
+  });
+});
+
+gsap.utils.toArray('.reveal-left').forEach(el => {
+  gsap.to(el, {
+    opacity: 1, x: 0,
+    duration: 0.9, ease: 'power3.out',
+    scrollTrigger: { trigger: el, start: 'top 85%' }
+  });
+});
+
+gsap.utils.toArray('.reveal-right').forEach(el => {
+  gsap.to(el, {
+    opacity: 1, x: 0,
+    duration: 0.9, ease: 'power3.out',
+    scrollTrigger: { trigger: el, start: 'top 85%' }
+  });
+});
+
+/* About cards — aparición escalonada */
+gsap.utils.toArray('.about-card').forEach((card, i) => {
+  gsap.from(card, {
+    opacity: 0, y: 60, scale: 0.95,
+    duration: 0.8, ease: 'power3.out', delay: i * 0.12,
+    scrollTrigger: { trigger: '#about .about-cards', start: 'top 80%' }
+  });
+});
+
+/* Contadores animados */
+gsap.utils.toArray('[data-target]').forEach(el => {
+  const target = +el.getAttribute('data-target');
+  ScrollTrigger.create({
+    trigger: el,
+    start: 'top 85%',
+    once: true,
+    onEnter: () => {
+      gsap.to({ val: 0 }, {
+        val: target, duration: 1.8, ease: 'power2.out',
+        onUpdate: function() {
+          el.textContent = Math.round(this.targets()[0].val) + (target >= 100 ? '+' : '');
+        }
+      });
+    }
+  });
+});
+
+/* Gallery items — aparición escalonada */
+gsap.utils.toArray('.gallery-item').forEach((item, i) => {
+  gsap.from(item, {
+    opacity: 0, y: 40, scale: 0.96,
+    duration: 0.7, ease: 'power3.out', delay: i * 0.1,
+    scrollTrigger: { trigger: '#gallery .gallery-grid', start: 'top 80%' }
+  });
+});
+
+/* Línea de nav fire al hacer scroll */
+gsap.to('.hero-line', {
+  scaleX: 0, duration: 0.5, ease: 'none',
+  scrollTrigger: { trigger: '#hero', start: 'bottom 80%' }
+});
+
+/* Parallax del hero BG */
+gsap.to('.hero-bg-img', {
+  yPercent: 25,
+  ease: 'none',
+  scrollTrigger: {
+    trigger: '#hero',
+    start: 'top top',
+    end: 'bottom top',
+    scrub: true
+  }
+});
+
+/* Contact form — animación entrada */
+gsap.from('.contact-form > *', {
+  opacity: 0, y: 30,
+  duration: 0.6, ease: 'power2.out',
+  stagger: 0.1,
+  scrollTrigger: { trigger: '.contact-form', start: 'top 80%' }
+});
+
+/* ══ VIDEO ══ */
+function loadVideo() {
+  // Reemplaza con tu URL de YouTube embed
+  const videoId = 'ZsdmmA3Li6A'; // ← Cambia esto por tu video ID
+  const frame = document.getElementById('videoFrame');
+  const placeholder = document.getElementById('videoPlaceholder');
+  frame.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+  frame.style.display = 'block';
+  placeholder.style.display = 'none';
+}
+
+/* ══ MOBILE NAV ══ */
+function openMobileMenu() {
+  document.getElementById('mobileMenu').classList.add('active');
+  gsap.from('#mobileMenu a', { opacity:0, y:30, stagger:0.1, duration:0.4, ease:'power2.out' });
+  document.body.style.overflow = 'hidden';
+}
+function closeMobileMenu() {
+  document.getElementById('mobileMenu').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+/* ══ FORM ══ */
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('.btn-submit');
+  btn.textContent = '¡Mensaje enviado! 🔥';
+  btn.style.background = 'linear-gradient(135deg, #1a8a1a, #2db22d)';
+  btn.style.boxShadow = '0 8px 30px rgba(45,178,45,0.4)';
+  setTimeout(() => {
+    btn.innerHTML = 'Enviar mensaje <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>';
+    btn.style.background = '';
+    btn.style.boxShadow = '';
+    e.target.reset();
+  }, 3000);
+}
+
+/* ══ Magnetic hero logo ══ */
+const logoWrap = document.querySelector('.hero-logo-wrap');
+if (logoWrap) {
+  logoWrap.addEventListener('mousemove', e => {
+    const rect = logoWrap.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top  + rect.height / 2;
+    const dx = (e.clientX - cx) * 0.06;
+    const dy = (e.clientY - cy) * 0.06;
+    gsap.to(logoWrap, { x: dx, y: dy, duration: 0.4, ease: 'power2.out' });
+  });
+  logoWrap.addEventListener('mouseleave', () => {
+    gsap.to(logoWrap, { x: 0, y: 0, duration: 0.6, ease: 'elastic.out(1,0.5)' });
+  });
+}
+</script>
+</body>
+</html>
