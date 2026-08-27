@@ -61,7 +61,7 @@
     <div class="hero-content">
       <div class="hero-badge" id="heroBadge">
         <span class="hero-badge-dot"></span>
-        Música en vivo · DJ Set · Electrónica
+        Música en vivo · DJ Set · Dancehall
       </div>
 
       <div class="hero-logo-wrap">
@@ -90,15 +90,20 @@
 
       <div class="video-wrap reveal-right">
         <!-- REEMPLAZA el src con tu video de YouTube: https://www.youtube.com/embed/TU_VIDEO_ID -->
-        <div class="video-placeholder" id="videoPlaceholder" onclick="loadVideo()">
-          <div class="video-play-btn">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="white">
-              <polygon points="5,3 19,12 5,21" />
-            </svg>
+        <div class="video-wrap reveal-right">
+          <div class="video-placeholder" id="videoPlaceholder" onclick="loadVideo()">
+            <div class="video-play-btn">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white">
+                <polygon points="5,3 19,12 5,21" />
+              </svg>
+            </div>
+            <span id="videoPlaceholderText">Ver presentación</span>
           </div>
-          <span>Ver presentación</span>
+          <iframe id="videoFrame" style="display:none" src="" allow="autoplay; encrypted-media" allowfullscreen>
+          </iframe>
+          <div class="video-deco"></div>
         </div>
-        <iframe id="videoFrame" style="display:none" src="https://www.youtube.com/embed/ZsdmmA3Li6A?autoplay=1"
+        <iframe id="videoFrame" style="display:none" src="https://www.youtube.com/embed/aHUfYCE_QnQ"
           allow="autoplay; encrypted-media" allowfullscreen>
         </iframe>
         <div class="video-deco"></div>
@@ -116,41 +121,25 @@
 
       <div class="about-cards">
         <div class="about-card">
-          <div class="about-card-bg">
-            <!-- Imagen artista 1: coloca background-image: url('foto1.jpg') -->
-            <span class="g-icon">DJ</span>
-          </div>
+          <div class="about-card-bg"></div>
           <span class="about-card-num">01</span>
           <div class="about-card-info">
-            <div class="about-card-name">NOMBRE BAQUEZ</div>
-            <div class="about-card-role">DJ · Productor</div>
-            <div class="about-card-bio">Arquitecto del sonido. Con más de X años en las tornamesas, su flow es
-              inconfundible.</div>
+            <div class="about-card-name">Juan Baquedo</div>
+            <div class="about-card-role">DJ</div>
+            <div class="about-card-bio">
+              La voz del fuego. Su energía en el micrófono prende cada evento como ninguno.</div>
           </div>
         </div>
 
         <div class="about-card">
-          <div class="about-card-bg">
-            <span class="g-icon">MC</span>
-          </div>
+          <div class="about-card-bg"></div>
           <span class="about-card-num">02</span>
           <div class="about-card-info">
-            <div class="about-card-name">NOMBRE BAQUEZ</div>
-            <div class="about-card-role">MC · Productor</div>
-            <div class="about-card-bio">La voz del fuego. Su energía en el micrófono prende cada evento como ninguno.
+            <div class="about-card-name">Camilo Baquedo</div>
+            <div class="about-card-role">DJ</div>
+            <div class="about-card-bio">Arquitecto del sonido, su flow es
+              inconfundible.
             </div>
-          </div>
-        </div>
-
-        <div class="about-card">
-          <div class="about-card-bg">
-            <span class="g-icon">VJ</span>
-          </div>
-          <span class="about-card-num">03</span>
-          <div class="about-card-info">
-            <div class="about-card-name">NOMBRE BAQUE2</div>
-            <div class="about-card-role">VJ · Dirección artística</div>
-            <div class="about-card-bio">Los visuales que complementan el universo VIBRAZ en cada show en vivo.</div>
           </div>
         </div>
       </div>
@@ -158,21 +147,21 @@
       <div class="about-text-block">
         <div class="about-stat-col reveal-left">
           <div class="about-stat">
-            <span class="about-stat-num" data-target="200">0</span>
+            <span class="about-stat-num" data-target="80">0</span>
             <span class="about-stat-label">Shows realizados</span>
           </div>
           <div class="about-stat">
-            <span class="about-stat-num" data-target="15">0</span>
+            <span class="about-stat-num" data-target="10">0</span>
             <span class="about-stat-label">Ciudades</span>
           </div>
           <div class="about-stat">
-            <span class="about-stat-num" data-target="8">0</span>
+            <span class="about-stat-num" data-target="10">0</span>
             <span class="about-stat-label">Años juntos</span>
           </div>
         </div>
 
         <div class="about-desc reveal-right">
-          <strong>VIBRAZ by Baque2</strong> nació de la pasión compartida de tres hermanos por la música dancehall, el
+          <strong>VIBRAZ by Baque2</strong> nació de la pasión compartida de dos hermanos por la música dancehall, el
           Afro y los ritmos que mueven a las multitudes. Desde sus primeras sesiones en el barrio hasta los
           escenarios más grandes del país, su propuesta es simple: <strong>si no lo sientes, no es suficiente.</strong>
           <br><br>
@@ -253,12 +242,14 @@
       <!-- Ticker -->
       <div class="gallery-ticker">
         <div class="ticker-track">
-          <div class="ticker-item">Bogotá <span class="sep">✦</span> Medellín <span class="sep">✦</span> Cali <span
-              class="sep">✦</span> Barranquilla <span class="sep">✦</span> Cartagena <span class="sep">✦</span> Pereira
-            <span class="sep">✦</span> Bucaramanga <span class="sep">✦</span> Manizales <span class="sep">✦</span></div>
-          <div class="ticker-item">Bogotá <span class="sep">✦</span> Medellín <span class="sep">✦</span> Cali <span
-              class="sep">✦</span> Barranquilla <span class="sep">✦</span> Cartagena <span class="sep">✦</span> Pereira
-            <span class="sep">✦</span> Bucaramanga <span class="sep">✦</span> Manizales <span class="sep">✦</span></div>
+          <div class="ticker-item"> <span class="sep">✦</span> Majestic <span class="sep">✦</span> <span
+              class="sep">✦</span> Barranquilla <span class="sep">✦</span> Cartagena <span class="sep">✦</span>
+            <span class="sep">✦</span> <span class="sep">✦</span> El Yucal <span class="sep">✦</span>
+          </div>
+          <div class="ticker-item"> <span class="sep">✦</span> Majestic <span class="sep">✦</span> <span
+              class="sep">✦</span> Barranquilla <span class="sep">✦</span> Cartagena <span class="sep">✦</span>
+            <span class="sep">✦</span> <span class="sep">✦</span> El Yucal <span class="sep">✦</span>
+          </div>
         </div>
       </div>
     </div>
@@ -271,45 +262,54 @@
       <h2 class="section-title reveal">CONTÁCTANOS</h2>
       <p>¿Quieres a VIBRAZ en tu evento? Escríbenos y haremos que la noche sea inolvidable.</p>
 
-      <form class="contact-form" onsubmit="handleSubmit(event)">
+      <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
         <div class="form-row">
           <div class="form-field">
-            <input type="text" id="nombre" placeholder=" " required>
+            <input type="text" id="nombre" name="nombre" placeholder=" " required>
             <label for="nombre">Tu nombre</label>
           </div>
           <div class="form-field">
-            <input type="email" id="email" placeholder=" " required>
+            <input type="email" id="email" name="email" placeholder=" " required>
             <label for="email">Correo electrónico</label>
           </div>
         </div>
         <div class="form-row">
           <div class="form-field">
-            <input type="text" id="ciudad" placeholder=" ">
+            <input type="text" id="ciudad" name="ciudad" placeholder=" ">
             <label for="ciudad">Ciudad del evento</label>
           </div>
           <div class="form-field">
-            <input type="text" id="fecha" placeholder=" " onfocus="this.type='date'"
+            <input type="text" id="fecha" name="fecha" placeholder=" " onfocus="this.type='date'"
               onblur="if(!this.value)this.type='text'">
             <label for="fecha">Fecha aproximada</label>
           </div>
         </div>
         <div class="form-field">
-          <textarea id="mensaje" placeholder=" " required></textarea>
+          <textarea id="mensaje" name="mensaje" placeholder=" " required></textarea>
           <label for="mensaje">Cuéntanos sobre tu evento</label>
         </div>
+
+        <!-- Config FormSubmit -->
+        <input type="hidden" name="_subject" value="Nueva solicitud de evento — VIBRAZ">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+
         <button type="submit" class="btn-submit">
-          Enviar mensaje
+          <span class="btn-submit-text">Enviar mensaje</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
             <line x1="22" y1="2" x2="11" y2="13" />
             <polygon points="22 2 15 22 11 13 2 9 22 2" />
           </svg>
         </button>
+
+        <p id="formStatus" style="margin-top:1rem; font-size:0.85rem; text-align:center;"></p>
       </form>
 
       <div class="contact-socials">
         <!-- Instagram -->
-        <a href="#" class="social-btn" title="Instagram">
+        <a href="instagram.com/baque2djs" class="social-btn" title="Instagram">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
             stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="2" width="20" height="20" rx="5" />
@@ -318,14 +318,14 @@
           </svg>
         </a>
         <!-- TikTok -->
-        <a href="#" class="social-btn" title="TikTok">
+        <a href="https://www.tiktok.com/@baque2djs?_r=1&_t=ZS-99EvFAMfNuG" class="social-btn" title="TikTok">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
             <path
               d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.79a8.18 8.18 0 004.78 1.52V6.85a4.85 4.85 0 01-1.01-.16z" />
           </svg>
         </a>
         <!-- YouTube -->
-        <a href="#" class="social-btn" title="YouTube">
+        <a href="http://youtube.com/@baque2djs" class="social-btn" title="YouTube">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
             stroke-linecap="round" stroke-linejoin="round">
             <path
@@ -334,15 +334,15 @@
           </svg>
         </a>
         <!-- Spotify -->
-        <a href="#" class="social-btn" title="Spotify">
+        <!-- <a href="#" class="social-btn" title="Spotify">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
             stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="10" />
             <path d="M8 13s1.5-1 4-1 5 1 5 1M7 10s2-1.5 5-1.5 6 1.5 6 1.5M9 16s1-0.5 3-0.5 4 0.5 4 0.5" />
           </svg>
-        </a>
+        </a> -->
         <!-- WhatsApp -->
-        <a href="https://wa.me/57TUNUMERO" class="social-btn" title="WhatsApp">
+        <a href="wa.me/573005318916" class="social-btn" title="WhatsApp">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
             <path
               d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
@@ -355,7 +355,7 @@
   <!-- Footer -->
   <footer>
     <span class="footer-brand">VIBRAZ</span>
-    <span class="footer-copy">© 2025 VIBRAZ by Baquez. Todos los derechos reservados.</span>
+    <span class="footer-copy">© 2026 VIBRAZ by Baque2. Todos los derechos reservados.</span>
   </footer>
 
   <script>
@@ -517,15 +517,44 @@
     });
 
     /* ══ VIDEO ══ */
+    const videoId = 'aHUfYCE_QnQ';
+    const premiereDate = new Date('2026-08-27T19:00:00-05:00'); // 7:00pm hora Colombia
+
     function loadVideo() {
-      // Reemplaza con tu URL de YouTube embed
-      const videoId = 'ZsdmmA3Li6A'; // ← Cambia esto por tu video ID
+      const now = new Date();
       const frame = document.getElementById('videoFrame');
       const placeholder = document.getElementById('videoPlaceholder');
+
+      if (now < premiereDate) {
+        // Aún no se estrena: llevar directo a YouTube (ahí sí funciona el countdown)
+        window.open(`https://www.youtube.com/watch?v=${videoId}`, '_blank');
+        return;
+      }
+
+      // Ya se estrenó: cargar el embed normal
       frame.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
       frame.style.display = 'block';
       placeholder.style.display = 'none';
     }
+
+    // Actualiza el texto del placeholder según falte o no para el estreno
+    function updateVideoPlaceholderText() {
+      const now = new Date();
+      const textEl = document.getElementById('videoPlaceholderText');
+      if (!textEl) return;
+
+      if (now < premiereDate) {
+        const diffMs = premiereDate - now;
+        const hrs = Math.floor(diffMs / (1000 * 60 * 60));
+        const mins = Math.floor((diffMs % (1000 * 60 * 60)) / (1000 * 60));
+        textEl.textContent = `🔴 Se estrena en ${hrs}h ${mins}min`;
+      } else {
+        textEl.textContent = 'Ver presentación';
+      }
+    }
+
+    updateVideoPlaceholderText();
+    setInterval(updateVideoPlaceholderText, 60000); // actualiza cada minuto
 
     /* ══ MOBILE NAV ══ */
     function openMobileMenu() {
@@ -541,16 +570,39 @@
     /* ══ FORM ══ */
     function handleSubmit(e) {
       e.preventDefault();
-      const btn = e.target.querySelector('.btn-submit');
-      btn.textContent = '¡Mensaje enviado! 🔥';
-      btn.style.background = 'linear-gradient(135deg, #1a8a1a, #2db22d)';
-      btn.style.boxShadow = '0 8px 30px rgba(45,178,45,0.4)';
-      setTimeout(() => {
-        btn.innerHTML = 'Enviar mensaje <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>';
-        btn.style.background = '';
-        btn.style.boxShadow = '';
-        e.target.reset();
-      }, 3000);
+      const form = e.target;
+      const btn = form.querySelector('.btn-submit');
+      const originalHTML = btn.innerHTML;
+
+      btn.disabled = true;
+      btn.textContent = 'Enviando...';
+
+      const formData = new FormData(form);
+
+      fetch('https://formsubmit.co/ajax/Hermanosbaquedo23@gmail.com', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: formData
+      })
+        .then(res => res.json())
+        .then(() => {
+          btn.textContent = '¡Mensaje enviado! 🔥';
+          btn.style.background = 'linear-gradient(135deg, #1a8a1a, #2db22d)';
+          btn.style.boxShadow = '0 8px 30px rgba(45,178,45,0.4)';
+          form.reset();
+        })
+        .catch(() => {
+          btn.textContent = 'Error, intenta de nuevo';
+          btn.style.background = 'linear-gradient(135deg, #a51a1a, #cc2020)';
+        })
+        .finally(() => {
+          setTimeout(() => {
+            btn.disabled = false;
+            btn.innerHTML = originalHTML;
+            btn.style.background = '';
+            btn.style.boxShadow = '';
+          }, 3000);
+        });
     }
 
     /* ══ Magnetic hero logo ══ */
